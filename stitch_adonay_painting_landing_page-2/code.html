@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Adonay Painting - Pintura Residencial y Comercial</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed": "#001a40",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-high": "#e8e8e8",
+                    "error-container": "#ffdad6",
+                    "outline": "#747780",
+                    "surface-container": "#eeeeee",
+                    "on-secondary-fixed-variant": "#584400",
+                    "inverse-surface": "#2f3131",
+                    "error": "#ba1a1a",
+                    "primary": "#002452",
+                    "secondary": "#755b00",
+                    "surface-tint": "#425e91",
+                    "tertiary-fixed": "#e1e3e4",
+                    "primary-container": "#1b3a6b",
+                    "on-surface-variant": "#44474f",
+                    "on-secondary": "#ffffff",
+                    "outline-variant": "#c4c6d0",
+                    "inverse-on-surface": "#f0f1f1",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed": "#241a00",
+                    "surface-bright": "#f9f9f9",
+                    "secondary-container": "#fed977",
+                    "on-background": "#1a1c1c",
+                    "tertiary": "#232526",
+                    "on-tertiary-fixed-variant": "#454748",
+                    "on-error": "#ffffff",
+                    "primary-fixed": "#d7e2ff",
+                    "surface-variant": "#e2e2e2",
+                    "surface": "#f9f9f9",
+                    "background": "#f9f9f9",
+                    "on-secondary-container": "#785d00",
+                    "secondary-fixed": "#ffe08f",
+                    "tertiary-fixed-dim": "#c5c7c8",
+                    "on-tertiary-fixed": "#191c1d",
+                    "on-error-container": "#93000a",
+                    "surface-container-highest": "#e2e2e2",
+                    "surface-dim": "#dadada",
+                    "on-primary-fixed-variant": "#294678",
+                    "surface-container-low": "#f3f3f4",
+                    "tertiary-container": "#383b3c",
+                    "secondary-fixed-dim": "#e6c364",
+                    "on-primary-container": "#89a5dd",
+                    "primary-fixed-dim": "#acc7ff",
+                    "on-tertiary-container": "#a3a5a6",
+                    "inverse-primary": "#acc7ff",
+                    "on-surface": "#1a1c1c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "stack-lg": "32px",
+                    "stack-sm": "8px",
+                    "container-max": "1280px",
+                    "section-padding-mobile": "48px",
+                    "stack-md": "16px",
+                    "section-padding-desktop": "80px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "title-sm": [
+                            "Montserrat"
+                    ],
+                    "body-md": [
+                            "Montserrat"
+                    ],
+                    "headline-md-mobile": [
+                            "Playfair Display"
+                    ],
+                    "label-caps": [
+                            "Montserrat"
+                    ],
+                    "headline-md": [
+                            "Playfair Display"
+                    ],
+                    "display-lg": [
+                            "Playfair Display"
+                    ],
+                    "display-lg-mobile": [
+                            "Playfair Display"
+                    ],
+                    "body-lg": [
+                            "Montserrat"
+                    ]
+            },
+            "fontSize": {
+                    "title-sm": [
+                            "20px",
+                            {
+                                    "lineHeight": "1.5",
+                                    "letterSpacing": "0.01em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-md-mobile": [
+                            "24px",
+                            {
+                                    "lineHeight": "1.3",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "label-caps": [
+                            "12px",
+                            {
+                                    "lineHeight": "1.0",
+                                    "letterSpacing": "0.1em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "headline-md": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.3",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "display-lg": [
+                            "48px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "display-lg-mobile": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "700"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ]
+            }
+        },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/90 dark:bg-surface-container/90 backdrop-blur-md border-b border-outline-variant/30 shadow-sm">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-mobile md:px-gutter h-20">
+<div class="flex items-center gap-4 gap-3">
+<img alt="Adonay Painting Logo" class="h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ujX2sksaG-FP5UJj_1ZwEDrFThxNQNcicpmbuBVuabJpbQQ-4bautu6bGo1PepGGXR3Mld4_3-48FSIZ5y4O5NN065_Gv4YcJKsfdd-70-c3bQ90Ioo4GA9l5hekis21_0kfqDumKq7_cGvuQpGccoD_u_3NZciXa37KX-eDMKU2TxxnYNb6pf6S9r29Qv6b1XUgBwKM7gNsOR9o3ItVYBes1TVXPsZCBg9hmftJZRIno1jufk8vY1wQ_oUlZVuRVOqiNTwZf5LZw"/>
+<span class="font-headline-md text-xl md:text-2xl font-bold uppercase text-primary-container tracking-tight whitespace-nowrap">Adonay Painting</span></div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors duration-300 font-title-sm text-title-sm" href="#services">Services</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors duration-300 font-title-sm text-title-sm" href="#why-us">Why Us</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary transition-colors duration-300 font-title-sm text-title-sm" href="#contact">Contact</a>
+</nav>
+<a class="bg-primary text-on-primary px-6 py-2 rounded font-title-sm text-title-sm hover:shadow-[0_4px_20px_rgba(0,36,82,0.1)] hover:-translate-y-1 transition-all duration-300 flex items-center gap-2" href="tel:7135550199">
+<span class="material-symbols-outlined icon-fill">phone</span>
+<span class="hidden sm:inline">Call Now</span>
+</a>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[707px] flex items-center justify-center overflow-hidden">
+<!-- Background Image with Overlay -->
+<div class="absolute inset-0 z-0">
+<img alt="Hero Background Placeholder" class="w-full h-full object-cover object-center" data-alt="A professional white Ford Transit service van parked in a residential driveway. On the side of the van, there is a circular logo for 'Adonay Painting' with a house and paintbrush icon. Below the logo, update the phone number text to '704-712-1086'. Remove any other phone numbers or text from the side of the van. The background should be a slightly blurred residential street. High-quality, realistic commercial photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWjPCmIeGpJMziNKZBR4sjWP1jGeAUDYP_Ab7wL9HW0i8UZkfr5IOkh8MDKnu2NgY0Qxyf-l-wUySd60yD1i2Mzn5e11D4BynoBLoGvE7dc-lS0qKKtoxKHC66lW1d6EQ06kkJWGjeiOA7cRQ7kZUaxl4gqxyxUEnn4Zv4ry53fnAFmdl7UgSxmnrV76vWidLHKy4LrKXDtpniFBPZMdSQ9I1dZhfUT2S1T-PadazIWHspyEsn7ggshn7dF0WWepgqt0T-vtqHH7g"/>
+<div class="absolute inset-0 bg-primary/70 mix-blend-multiply"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-gutter text-center flex flex-col items-center gap-stack-lg w-full">
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-primary max-w-4xl mx-auto drop-shadow-md">
+                    Transformamos tu hogar con color y precisión
+                </h1>
+<p class="font-body-lg text-body-lg text-primary-fixed-dim max-w-2xl mx-auto">
+                    Pintura residencial y comercial en Carolina del Norte
+                </p>
+<a class="mt-4 bg-secondary text-on-secondary-fixed px-8 py-4 rounded-full font-title-sm text-title-sm shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex items-center gap-3" href="https://wa.me/17135550199" rel="noopener noreferrer" target="_blank">
+                    Solicita tu cotización gratis
+                    <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</section>
+<!-- Services Section (Bento Grid Style) -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop bg-surface-container-lowest" id="services">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="text-center mb-stack-lg">
+<h2 class="font-headline-md-mobile text-headline-md-mobile md:font-headline-md md:text-headline-md text-primary mb-stack-sm">Nuestros Servicios</h2>
+<div class="w-24 h-1 bg-secondary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Service 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/30 shadow-[0_4px_20px_rgba(0,36,82,0.05)] hover:shadow-[0_8px_30px_rgba(0,36,82,0.1)] hover:-translate-y-1 transition-all duration-300 group flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-primary-container/10 flex items-center justify-center mb-4 group-hover:bg-secondary-container/20 transition-colors">
+<span class="material-symbols-outlined text-4xl text-secondary">format_paint</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-primary mb-2">Pintura interior y exterior</h3>
+</div>
+<!-- Service 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/30 shadow-[0_4px_20px_rgba(0,36,82,0.05)] hover:shadow-[0_8px_30px_rgba(0,36,82,0.1)] hover:-translate-y-1 transition-all duration-300 group flex flex-col items-center text-center lg:translate-y-4">
+<div class="w-16 h-16 rounded-full bg-primary-container/10 flex items-center justify-center mb-4 group-hover:bg-secondary-container/20 transition-colors">
+<span class="material-symbols-outlined text-4xl text-secondary">apartment</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-primary mb-2">Pintura comercial</h3>
+</div>
+<!-- Service 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/30 shadow-[0_4px_20px_rgba(0,36,82,0.05)] hover:shadow-[0_8px_30px_rgba(0,36,82,0.1)] hover:-translate-y-1 transition-all duration-300 group flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-primary-container/10 flex items-center justify-center mb-4 group-hover:bg-secondary-container/20 transition-colors">
+<span class="material-symbols-outlined text-4xl text-secondary">brush</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-primary mb-2">Acabados decorativos</h3>
+</div>
+<!-- Service 4 -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/30 shadow-[0_4px_20px_rgba(0,36,82,0.05)] hover:shadow-[0_8px_30px_rgba(0,36,82,0.1)] hover:-translate-y-1 transition-all duration-300 group flex flex-col items-center text-center lg:translate-y-4">
+<div class="w-16 h-16 rounded-full bg-primary-container/10 flex items-center justify-center mb-4 group-hover:bg-secondary-container/20 transition-colors">
+<span class="material-symbols-outlined text-4xl text-secondary">handyman</span>
+</div>
+<h3 class="font-title-sm text-title-sm text-primary mb-2">Reparación de superficies</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us (Asymmetric Layout) -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop bg-surface" id="why-us">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-stack-lg items-center">
+<div class="order-2 lg:order-1 flex flex-col gap-6">
+<div>
+<h2 class="font-headline-md-mobile text-headline-md-mobile md:font-headline-md md:text-headline-md text-primary mb-stack-sm">¿Por qué elegirnos?</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">The Master's Touch. Nos enorgullece ofrecer resultados excepcionales con atención meticulosa a cada detalle.</p>
+</div>
+<ul class="flex flex-col gap-4">
+<li class="flex items-center gap-4 bg-surface-container-lowest p-4 rounded-lg shadow-sm border border-outline-variant/20">
+<span class="material-symbols-outlined text-secondary text-2xl">verified_user</span>
+<span class="font-title-sm text-title-sm text-primary">Licensed &amp; Insured</span>
+</li>
+<li class="flex items-center gap-4 bg-surface-container-lowest p-4 rounded-lg shadow-sm border border-outline-variant/20 ml-0 lg:ml-8">
+<span class="material-symbols-outlined text-secondary text-2xl">workspace_premium</span>
+<span class="font-title-sm text-title-sm text-primary">7 años de experiencia</span>
+</li>
+<li class="flex items-center gap-4 bg-surface-container-lowest p-4 rounded-lg shadow-sm border border-outline-variant/20">
+<span class="material-symbols-outlined text-secondary text-2xl">diamond</span>
+<span class="font-title-sm text-title-sm text-primary">Materiales de alta calidad</span>
+</li>
+<li class="flex items-center gap-4 bg-surface-container-lowest p-4 rounded-lg shadow-sm border border-outline-variant/20 ml-0 lg:ml-8">
+<span class="material-symbols-outlined text-secondary text-2xl">request_quote</span>
+<span class="font-title-sm text-title-sm text-primary">Presupuesto gratis sin compromiso</span>
+</li>
+</ul>
+</div>
+<div class="order-1 lg:order-2 relative">
+<div class="absolute inset-0 bg-secondary/10 translate-x-4 translate-y-4 rounded-2xl z-0"></div>
+<img alt="Professional Painter Placeholder" class="relative z-10 rounded-2xl shadow-lg w-full h-[400px] object-cover object-center" data-alt="A professional painter in crisp white overalls meticulously applying a smooth coat of deep navy blue paint to an interior wall. The scene highlights craftsmanship and precision. Soft, natural daylight illuminates the clean, modern workspace, reflecting a high-end corporate service environment. The lighting is bright and clean." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBp7ddecBn8VMCwSr2qRnr0QXeKXYF2OgkDjmPq1F_M5CnoMcWmvE-dzrzHBmHqIQRQcaQ3EFDYCUIBvA2GTzu5Ybav3qJsDVlIT5UpFFOsn3T5gkfQusjSySDfLZG4fiOkcWl_xz28DfiHe1UY0Qx5JgSX93RhMT0Bx1IRWy-ZHlh-fDCAF7vwMyQT88vYmLjsuDlJy5DloCYxtuIvHVQRBCPHQLVve0-uRDtccfGFbMKsaYV_A5EWEMMyDlg0L0sIEru1nqkeJ5Y"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop bg-primary text-on-primary relative overflow-hidden" id="contact">
+<!-- Background pattern/texture subtle indication -->
+<div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 32px 32px;"></div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-stack-lg bg-surface-container-lowest rounded-2xl shadow-xl overflow-hidden text-on-surface">
+<!-- Contact Info & WhatsApp -->
+<div class="p-8 lg:p-12 bg-surface-container-low flex flex-col justify-center border-r border-outline-variant/20">
+<h2 class="font-headline-md-mobile text-headline-md-mobile md:font-headline-md md:text-headline-md text-primary mb-6">Contáctanos</h2>
+<div class="flex flex-col gap-6 mb-8">
+<a class="flex items-center gap-4 group" href="tel:7135550199">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-secondary/20 transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-secondary transition-colors">phone</span>
+</div>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant mb-1 uppercase">Llámanos</p>
+<p class="font-title-sm text-title-sm text-primary group-hover:text-secondary transition-colors">704-712-1086  English and spanish</p><div class="">704-456-5838 Español</div><p class=""></p>
+</div>
+</a>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">verified</span>
+</div>
+<div>
+<p class="font-title-sm text-title-sm text-primary">Licensed &amp; Insured</p>
+<p class="font-body-md text-body-md text-on-surface-variant">North Carolina</p>
+</div>
+</div>
+</div>
+<a class="bg-[#25D366] text-white px-6 py-4 rounded-lg font-title-sm text-title-sm shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-3" href="https://wa.me/17135550199" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined icon-fill">chat</span>
+                            Escríbenos por WhatsApp
+                        </a>
+</div>
+<!-- Contact Form -->
+<div class="p-8 lg:p-12">
+<h3 class="font-title-sm text-title-sm text-primary mb-6">Solicita Información</h3>
+<form class="flex flex-col gap-6">
+<div>
+<label class="sr-only" for="name">Nombre</label>
+<input class="w-full bg-surface-container-low border-0 border-b-2 border-outline-variant focus:border-secondary focus:ring-0 px-4 py-3 font-body-md text-body-md transition-colors rounded-t-md" id="name" placeholder="Tu Nombre" type="text"/>
+</div>
+<div>
+<label class="sr-only" for="phone">Teléfono</label>
+<input class="w-full bg-surface-container-low border-0 border-b-2 border-outline-variant focus:border-secondary focus:ring-0 px-4 py-3 font-body-md text-body-md transition-colors rounded-t-md" id="phone" placeholder="Tu Teléfono" type="tel"/>
+</div>
+<div>
+<label class="sr-only" for="message">Mensaje</label>
+<textarea class="w-full bg-surface-container-low border-0 border-b-2 border-outline-variant focus:border-secondary focus:ring-0 px-4 py-3 font-body-md text-body-md transition-colors rounded-t-md resize-none" id="message" placeholder="¿En qué podemos ayudarte?" rows="4"></textarea>
+</div>
+<button class="bg-primary text-on-primary px-6 py-3 rounded font-title-sm text-title-sm shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300" type="submit">
+                                Enviar Mensaje
+                            </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-surface-container-lowest w-full border-t border-primary-container text-on-primary dark:text-on-surface font-body-md text-body-md">
+<div class="flex flex-col md:flex-row justify-between items-center gap-stack-md max-w-container-max mx-auto py-stack-lg px-margin-mobile">
+<div class="flex items-center gap-4">
+<img alt="Adonay Painting Logo Placeholder" class="h-10 w-10 object-contain h-14 w-auto" data-alt="A refined, minimalist vector logo featuring a house silhouette intertwined with a paintbrush and a laurel wreath. This version is subtly muted in greyscale to serve as a footer element." src="https://lh3.googleusercontent.com/aida/ADBb0ujX2sksaG-FP5UJj_1ZwEDrFThxNQNcicpmbuBVuabJpbQQ-4bautu6bGo1PepGGXR3Mld4_3-48FSIZ5y4O5NN065_Gv4YcJKsfdd-70-c3bQ90Ioo4GA9l5hekis21_0kfqDumKq7_cGvuQpGccoD_u_3NZciXa37KX-eDMKU2TxxnYNb6pf6S9r29Qv6b1XUgBwKM7gNsOR9o3ItVYBes1TVXPsZCBg9hmftJZRIno1jufk8vY1wQ_oUlZVuRVOqiNTwZf5LZw"/>
+<span class="font-headline-md text-headline-md text-secondary-container">Adonay Painting</span>
+</div>
+<p class="text-center md:text-right text-primary-fixed-dim/80 text-sm">
+                © 2020  Adonay Painting – Carolina del Norte.<br class="block sm:hidden"/> Todos los derechos reservados. Licensed &amp; Insured.
+            </p>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-6 right-6 flex flex-col gap-4 z-50">
+<!-- Floating WhatsApp Button -->
+<a aria-label="Chat on WhatsApp" class="bg-[#25D366] text-white rounded-full p-4 shadow-xl hover:scale-110 transition-transform duration-300 flex items-center justify-center" href="https://wa.me/17135550199" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined icon-fill text-3xl">chat</span>
+</a>
+</nav>
+</body></html>
